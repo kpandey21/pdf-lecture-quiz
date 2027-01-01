@@ -55,7 +55,7 @@ const elements = {
 
 const state = {
   file: null,
-  sourceName: "Lecture quiz",
+  sourceName: "Kiyoshi Quizes Your Class",
   questions: [],
   answers: [],
   currentIndex: 0,
