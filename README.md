@@ -1,4 +1,4 @@
-# PDF Lecture Quiz
+# Kiyoshi Quizes Your Class
 
 An online quiz application that turns lecture-note PDFs into multiple-choice
 practice questions.
