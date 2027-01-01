@@ -1,1 +1,1 @@
-{"description":"Generate multiple-choice quizzes from lecture-note PDFs in the browser.","engines":{"node":">=18"},"name":"pdf-lecture-quiz","private":true,"scripts":{"start":"python3 -m http.server 8000","test":"node --test"},"type":"module","version":"1.0.0"}
+{"description":"Kiyoshi Quizes Your Class: generate multiple-choice quizzes from lecture-note PDFs in the browser.","engines":{"node":">=18"},"name":"pdf-lecture-quiz","private":true,"scripts":{"start":"python3 -m http.server 8000","test":"node --test"},"type":"module","version":"1.0.0"}
