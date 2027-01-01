@@ -1,5 +1,11 @@
 # Kiyoshi Quizes Your Class
 
+
+TO USE THIS APPLICATION, JUST CLICK THIS LINK:
+
+https://kpandey21.github.io/pdf-lecture-quiz/
+
+
 An online quiz application that turns lecture-note PDFs into multiple-choice
 practice questions.
 
